@@ -1,26 +1,21 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio-Rendy</title>
-    <style>
-        body, html {
-            margin: 0;
-            padding: 0;
-            height: 100%;
-            overflow: hidden;
-        }
-        iframe {
-            border: none;
-            width: 100%;
-            height: 100%;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio Rendy</title>
+<style>
+  html,body{margin:0;height:100%;background:#FBFBFC}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
+</style>
 </head>
 <body>
-
-    <iframe src="https://script.google.com/macros/s/AKfycbwKXctNC6PveDa3WAWAHh-5GIXoqg-_E_T2w2gN1-O9sVUJ2Zq6GlxnONZmKnzW9wI/exec"></iframe>
-
+<!-- https://script.google.com/macros/s/AKfycbwKXctNC6PveDa3WAWAHh-5GIXoqg-_E_T2w2gN1-O9sVUJ2Zq6GlxnONZmKnzW9wI/exec -->
+<iframe id="app" title="Portofolio Rendy Setiawan" allow="clipboard-write"></iframe>
+<script>
+  var EXEC = "https://script.google.com/macros/s/AKfycbwKXctNC6PveDa3WAWAHh-5GIXoqg-_E_T2w2gN1-O9sVUJ2Zq6GlxnONZmKnzW9wI/exec";
+  // Meneruskan ?demo=a|b|c ke web app, sehingga halaman demo tetap berada di alamat GitHub ini.
+  document.getElementById('app').src = EXEC + window.location.search;
+</script>
 </body>
 </html>
